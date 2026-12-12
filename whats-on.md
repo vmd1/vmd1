@@ -1,2 +1,0 @@
-- Building an Android <-> Mac Continuity app
-- Building a custom fork of Debian for my edge servers to improve performance and security
