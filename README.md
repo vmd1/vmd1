@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://vmd1.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=5B8DDB&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=I+build+secure%2C+self-hosted+systems;And+break+them+%28ethically%29+for+fun;Gossip%2C+TMTools%2C+Acexam+and+a+homelab" alt="I build secure, self-hosted systems, and break them (ethically) for fun"></a>
+  <a href="https://vmd1.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=5B8DDB&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=Self-hoster;Kubernetes+tinkerer;Robotics+builder;Ethical+hacker" alt="Self-hoster, Kubernetes tinkerer, robotics builder, ethical hacker"></a>
 </p>
 
 <p align="center">
-  I'm <b>Vivaan</b>, a developer in England.
+  I'm <b>Vivaan</b>. I build secure, self-hosted systems, and break them (ethically) for fun.
 </p>
 
 <p align="center">
@@ -21,7 +21,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/vmd1?style=flat&logo=github" alt="Followers">
   <img src="https://img.shields.io/github/stars/vmd1?style=flat&logo=github&label=total%20stars" alt="Total stars">
-  <img src="https://img.shields.io/badge/based_in-England-5B8DDB?style=flat" alt="Based in England">
 </p>
 
 ## Featured projects
