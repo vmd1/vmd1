@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vmd1.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=5B8DDB&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=Self-hoster;Kubernetes+tinkerer;Robotics+builder;Ethical+hacker" alt="Self-hoster, Kubernetes tinkerer, robotics builder, ethical hacker"></a>
+  <a href="https://vmd1.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=5B8DDB&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=Programmer;Self-hoster;Kubernetes+tinkerer;Robotics+builder;Ethical+hacker" alt="Programmer, self-hoster, Kubernetes tinkerer, robotics builder, ethical hacker"></a>
 </p>
 
 <p align="center">
@@ -21,6 +21,8 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/vmd1?style=flat&logo=github" alt="Followers">
   <img src="https://img.shields.io/github/stars/vmd1?style=flat&logo=github&label=total%20stars" alt="Total stars">
+  <a href="https://github.com/vmd1-robotics"><img src="https://img.shields.io/badge/vmd1--robotics-24283E?style=flat&logo=github&logoColor=white" alt="vmd1-robotics organisation"></a>
+  <a href="https://github.com/vmd1-lab"><img src="https://img.shields.io/badge/vmd1--lab-24283E?style=flat&logo=github&logoColor=white" alt="vmd1-lab organisation"></a>
 </p>
 
 ## Featured projects
