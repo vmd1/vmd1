@@ -40,13 +40,13 @@ Mac and Android working as one: notifications, clipboard, screen mirroring and U
 </td>
 <td width="50%" valign="top">
 
-### [TMTools](https://github.com/aroboticsteam/tmtools)
+### [TMTools](https://github.com/vmd1-robotics/tmtools)
 
 Runs the production side of a VEX Robotics competition: match events drive lights, cameras, OBS scenes, music, instant replays and team displays.
 
-<a href="https://github.com/aroboticsteam/tmtools"><img src="https://img.shields.io/github/stars/aroboticsteam/tmtools?style=flat" alt="Stars"></a> <a href="https://github.com/aroboticsteam/tmtools/actions"><img src="https://img.shields.io/github/actions/workflow/status/aroboticsteam/tmtools/tests.yml?style=flat" alt="Tests"></a> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
+<a href="https://github.com/vmd1-robotics/tmtools"><img src="https://img.shields.io/github/stars/vmd1-robotics/tmtools?style=flat" alt="Stars"></a> <a href="https://github.com/vmd1-robotics/tmtools/actions"><img src="https://img.shields.io/github/actions/workflow/status/vmd1-robotics/tmtools/tests.yml?style=flat" alt="Tests"></a> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
 
-<a href="https://github.com/aroboticsteam/tmtools">Code</a> · <a href="https://tmtools-demo.vmd1.dev/">Live demo</a> · <a href="https://vmd1.dev/guides/tools-for-vex-tm-part-2/">Write-up</a>
+<a href="https://github.com/vmd1-robotics/tmtools">Code</a> · <a href="https://tmtools-demo.vmd1.dev/">Live demo</a> · <a href="https://vmd1.dev/guides/tools-for-vex-tm-part-2/">Write-up</a>
 
 </td>
 </tr>
