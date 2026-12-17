@@ -80,6 +80,12 @@ The Kubernetes manifests behind my self-hosted cluster, which spans three countr
 
 See everything on [vmd1.dev/projects](https://vmd1.dev/projects/) or in [my repositories](https://github.com/vmd1?tab=repositories).
 
+## Activity
+
+<p align="center">
+  <img src="isocalendar.svg" alt="Isometric calendar of the last year of contributions" width="720">
+</p>
+
 ## Toolbox
 
 <h4 align="center">Languages</h4>
