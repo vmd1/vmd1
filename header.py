@@ -7,7 +7,7 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 W, H, SS = 1280, 600, 2            # output size, supersampling
 FPS, SECONDS = 20, 12
 N = FPS * SECONDS
-COUNT, LINK, LINE_ALPHA = 95, 125, 0.28
+COUNT, LINK, LINE_ALPHA = 95, 140, 0.75
 COLOURS = [(216, 194, 255), (245, 168, 230), (255, 195, 210), (183, 200, 255)]
 rng = random.Random(7)
 
@@ -24,7 +24,7 @@ for c, r in cells:
         x=-60 + (c + rng.random()) * (W + 120) / cols, y=-40 + (r + rng.random()) * (H + 80) / rows,
         ax=rng.uniform(22, 55), ay=rng.uniform(18, 45), px=rng.random() * math.tau, py=rng.random() * math.tau,
         d=rng.choice([1, -1]), bx=rng.uniform(4, 12), by=rng.uniform(4, 12), qx=rng.random() * math.tau,
-        qy=rng.random() * math.tau, r=rng.uniform(1.1, 3.0), o=rng.uniform(0.3, 0.75), col=rng.choice(COLOURS)))
+        qy=rng.random() * math.tau, r=rng.uniform(2.0, 4.2), o=rng.uniform(0.7, 1.0), col=rng.choice(COLOURS)))
 
 def position(p, i):
     t = math.tau * i / N
@@ -40,8 +40,8 @@ def frame(i):
         for c in range(a + 1, COUNT):
             dist = math.dist(pos[a], pos[c])
             if dist < LINK:
-                alpha = int(255 * LINE_ALPHA * (1 - dist / LINK))
-                d.line([tuple(v * SS for v in pos[a]), tuple(v * SS for v in pos[c])], (200, 168, 255, alpha), SS)
+                alpha = int(255 * LINE_ALPHA * min(1, 1.6 * (1 - dist / LINK)))
+                d.line([tuple(v * SS for v in pos[a]), tuple(v * SS for v in pos[c])], (200, 168, 255, alpha), SS + 1)
     dots = Image.new("RGBA", layer.size)
     d = ImageDraw.Draw(dots)
     for p, (x, y) in zip(parts, pos):
