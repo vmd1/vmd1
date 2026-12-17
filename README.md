@@ -66,13 +66,13 @@ Free AI-powered exam revision for UK students: real past-paper questions with ma
 </td>
 <td width="50%" valign="top">
 
-### [Homelab](https://github.com/vmd1/kubernetes)
+### [Homelab](https://github.com/vmd1-lab/kubernetes)
 
 The Kubernetes manifests behind my self-hosted cluster, which spans three countries and is reconciled by FluxCD.
 
-<a href="https://github.com/vmd1/kubernetes/commits"><img src="https://img.shields.io/github/last-commit/vmd1/kubernetes?style=flat" alt="Last commit"></a> <img src="https://img.shields.io/badge/k3s-FFC61C?style=flat&logo=k3s&logoColor=black" alt="k3s"> <img src="https://img.shields.io/badge/Flux-5468FF?style=flat&logo=flux&logoColor=white" alt="Flux"> <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&logoColor=white" alt="Traefik">
+<a href="https://github.com/vmd1-lab/kubernetes/commits"><img src="https://img.shields.io/github/last-commit/vmd1-lab/kubernetes?style=flat" alt="Last commit"></a> <img src="https://img.shields.io/badge/k3s-FFC61C?style=flat&logo=k3s&logoColor=black" alt="k3s"> <img src="https://img.shields.io/badge/Flux-5468FF?style=flat&logo=flux&logoColor=white" alt="Flux"> <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&logoColor=white" alt="Traefik">
 
-<a href="https://github.com/vmd1/kubernetes">Code</a> · <a href="https://vmd1.dev/k3s/">Blog series</a>
+<a href="https://github.com/vmd1-lab/kubernetes">Code</a> · <a href="https://vmd1.dev/k3s/">Blog series</a>
 
 </td>
 </tr>
