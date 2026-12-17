@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/metrics.yml]
+    paths: [.github/workflows/metrics.yml, calendar.py]
 
 permissions:
   contents: write
@@ -20,7 +20,22 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: vmd1
           filename: isocalendar.svg
+          # the full card goes to a side branch; only the graphic is published on main
+          committer_branch: metrics-raw
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           config_timezone: Europe/London
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - name: Keep only the graphic
+        run: |
+          git fetch -q --depth=1 origin metrics-raw
+          git show FETCH_HEAD:isocalendar.svg > "$RUNNER_TEMP/card.svg"
+          python3 calendar.py "$RUNNER_TEMP/card.svg" isocalendar.svg
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qam 'Redraw the commit calendar'
+          git push -q
