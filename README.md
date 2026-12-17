@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.png" alt="Hey there!">
+  <img src="header.webp" alt="Hey there!">
 </p>
 
 <p align="center">
